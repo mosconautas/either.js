@@ -1,3 +1,5 @@
-export function add(a: number, b: number) {
-	return a + b;
-}
+export * from "./either";
+export * from "./either.base";
+export * from "./facade";
+export * from "./left";
+export * from "./right";
